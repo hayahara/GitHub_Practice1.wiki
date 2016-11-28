@@ -126,7 +126,7 @@ Projects를 생성해서 큰 주제를 나누고 게시판으로 사용하였습
 ===3.2 라이센스===
 ㅎㅇㅎㅅㄴㄷ 라이센스를 작성하고 라이센스를 적용하였습니다! Beerware License, Bob Please License(BPL)에서 영감을 얻어서 우리팀만의 특색이 담긴 라이센스입니다. 다음은 라이센스의 내용입니다. ㅎㅇㅎㅅㄴㄷ 라이센스(https://ur0n2.com/LICENSE.txt)
 
-<img src="https://cloud.githubusercontent.com/assets/23293878/20676900/bd92338c-b5d4-11e6-96e4-9a6ff9916920.png">
+<img src="https://cloud.githubusercontent.com/assets/23293878/20676980/fbe1a230-b5d4-11e6-9fa7-1372add3f3fb.png">
 
 ===3.3 릴리즈===
 캬. 아름답습니다.
