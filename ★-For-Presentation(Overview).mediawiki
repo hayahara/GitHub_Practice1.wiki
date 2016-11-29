@@ -90,14 +90,14 @@
 ===1.4 프로젝트 포크===
 > 원저작자에게 긍정적인 참여의 대한 피드백을 받고 Contributer가 되었고, 프로젝트를 포크(Fork) 해왔습니다.
 
-[[https://cloud.githubusercontent.com/assets/23293878/20699261/bcbe85b2-b649-11e6-8000-186a2dca05ba.png]]
+[[https://cloud.githubusercontent.com/assets/23293878/20711450/1608a22c-b683-11e6-8c41-48d3314c009a.png]]
 
 
 > Projects를 생성해서 큰 주제를 나누고 게시판으로 사용하였습니다. 
 
 [[https://cloud.githubusercontent.com/assets/23293878/20699461/cc52fc1e-b64a-11e6-9a7e-965ead72440d.JPG]]
 
-[[https://cloud.githubusercontent.com/assets/23293878/20703165/130438b8-b65e-11e6-9574-092d68b7f2bf.JPG]]
+[[https://cloud.githubusercontent.com/assets/23293878/20704536/fcdc339c-b662-11e6-8c13-42ecf35d2fa7.JPG]]
 
 [[https://cloud.githubusercontent.com/assets/23293878/20704540/fe168834-b662-11e6-8be7-1926c49ec070.JPG]]
 
@@ -301,6 +301,7 @@ GitHub의 이슈기능을 이용해 자료를 공유하였습니다. 자료를 �
  
  그리고 우리는 컨트리뷰터가 되었고 원저자에게 한글설명부분을 영어로 번역하자고 제안도 받았습니다!
 [[https://cloud.githubusercontent.com/assets/23293878/20707104/9696676e-b66d-11e6-9481-fd8645968738.png]]
+[[https://cloud.githubusercontent.com/assets/23293878/20711451/17851bc6-b683-11e6-9362-264588d34273.png]]
   
  작은 것들 하나하나 익혀나가다 보니, 코드부분이 아니라 프로젝트 분석, 리드미, 라이센스, 이슈등을 결국 기여까지 하는데 있어서 모두가 협업에 잘 참여했기에 가능했습니다. 여기에서 소통이 중요한 부분이었습니다.
 
@@ -329,3 +330,4 @@ GitHub의 이슈기능을 이용해 자료를 공유하였습니다. 자료를 �
  넣으면, 원래 있던 이미지만 나오게 됩니다.
 [[https://cloud.githubusercontent.com/assets/23293878/20709767/902d3468-b67a-11e6-85a2-ee0be94c9567.png]]
 
+[[https://cloud.githubusercontent.com/assets/23293878/20711307/5f87159c-b682-11e6-83c6-4721a1c60290.png]]
