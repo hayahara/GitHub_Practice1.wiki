@@ -75,7 +75,8 @@ Projects를 생성해서 큰 주제를 나누고 게시판으로 사용하였습
 
 [[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/helper.JPG]]
 
- Helper 클래스로, 이미지의 픽셀을 뽑아내오는 과정이다. 그림의 왼쪽위에 픽셀을 뺴와서 그곳에 메시지를 삽입할 것이다. 
+ Helper 클래스로, 이미지의 픽셀을 뽑아내오는 과정이다. 
+ 그림의 왼쪽위에 픽셀을 뺴와서 그곳에 메시지를 삽입할 것이다. 
 
 ===2.3 플젝게시판 현황===
 플젝게시판은 이렇게 꾸려져가고 있다.
