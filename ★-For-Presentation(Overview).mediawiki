@@ -122,11 +122,11 @@
 ===1.6 마일스톤===
 마일스톤은 아래와 같이 설정하였습니다.
 
-[[https://cloud.githubusercontent.com/assets/23293878/20702727/6de3127e-b65c-11e6-9751-2677200f576a.JPG]]
-[[https://cloud.githubusercontent.com/assets/23293878/20702869/df3ccb7c-b65c-11e6-8616-c9c28427e9e4.JPG]]
-[[https://cloud.githubusercontent.com/assets/23293878/20702873/e216f4d0-b65c-11e6-97bb-f4684ebd3ddc.JPG]]
-[[https://cloud.githubusercontent.com/assets/23293878/20702871/e09b4552-b65c-11e6-94f5-1ba0dda2c5e2.JPG]]
-
+[[https://cloud.githubusercontent.com/assets/23293878/20715751/8652264c-b693-11e6-9471-72cc4d27b4e2.png]]
+[[https://cloud.githubusercontent.com/assets/23293878/20715778/98de7a36-b693-11e6-893b-4104f317fc8e.png]]
+[[https://cloud.githubusercontent.com/assets/23293878/20715806/a95f9f2a-b693-11e6-9e99-4c09b466b93e.png]]
+[[https://cloud.githubusercontent.com/assets/23293878/20715829/b8534518-b693-11e6-9a80-95316b08cd43.png]]
+[[https://cloud.githubusercontent.com/assets/23293878/20715864/d86c7c0c-b693-11e6-8625-615ee85923a9.png]]
 GitHub 공부 마일스톤은 프로젝트 진행 중 지속적으로 필요한 사항이라 기간을 늘려가며 사용하였습니다.
 
 ==2. 진행중==
