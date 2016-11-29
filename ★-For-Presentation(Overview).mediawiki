@@ -1,31 +1,53 @@
 ==1. 시작하며==
 ===1.1 팀 구성===
+ 이준환
+ 김현식
+ 강승연
 
 ===1.2 프로젝트 선정하기===
- 주제
- 3개이거머였지3개 ㅋㅋㅋㅋㅋ + 핵사뷰 + 암복호화 + 네트워크 패킷툴 + 스테가노 + log parser + diff툴+ process explorer
  
- git선정기준
- - 보안관련툴
- - 모두 이해해야함: c 파이썬 자바
- - 플랫폼: 윈도 리눅스
- - 적당한 기능 추가 가능 
- - 도움말 버 튼
- - 적당한 기능 제안 가능
- - 응용
- - 풀리퀘를 받아 줄 활성화된 플젝인가
- - 초점: 코드, 번역, 주석
- - 꿀팁: 작은 플젝을 잡고 큰플젝을 덮어씌움
- - 혹은 보안 이외의 플젝
+ <주제>
+ --------------------------------
+ - 키로거
+ - 핵사뷰
+ - 암복호화 툴
+ - 네트워크 패킷툴
+ - Steganography 툴
+ - Log parser
+ - Diff 툴
+ - Process Explorer
  
- 후보:
+ <git선정기준>
+ --------------------------------
+ - 보안 관련 프로젝트 우선시
+ - 팀원들 모두 이해할 수 있는 언어
+   > C, Python, JAVA
+ - Windows, LiNUX 플랫폼 기반
+ - 활성화된 프로젝트
+   > 최근 Commit이 이루어지고 있는 프로젝트
+ - 너무 크지 않은 규모 
+   > 적당한 기능 추가/제안이 가능한 규모
+   > 응용하여 발전시킬 수 있는 규모
+   > 코드분석을 할 수 있을만 한 규모
+
+ **결론**
+ 보안 관련 툴이며 최근 수업과도 연관있는 Steganography 툴로 결정
+ 
+ <후보>
+ --------------------------------
  https://github.com/makaveli23/Img_Steganography
  https://github.com/suadev/steganography-dotnet
  https://github.com/zodiacon
- 
- 우린 이렇게 서로 얘기하면서 하고싶은것과 할 수 있는 것을 서로 맞춰가면서 프로젝트를 선정하고 컨택해서(이슈 사진) 소통의 문을 열었습니다.
 
- Regarding to your project, 컨택, 소통의 시작
+ **결론**
+ Windows 기반에 C#으로 팀원들이 어느정도 이해가 가능하고
+ 규모가 크지 않으며 최근 Commit도 자주 발생하고 있는 
+ "Suadev의 Steganography-dotnet"으로 결정
+
+ <원작자와의 Contact>
+[[https://cloud.githubusercontent.com/assets/23293878/20698005/2852a866-b641-11e6-911c-9bb1a2fe26df.JPG]]
+[[https://cloud.githubusercontent.com/assets/23293878/20698010/2f96b130-b641-11e6-96bc-85636f4e39aa.JPG]]
+[[https://cloud.githubusercontent.com/assets/23293878/20698015/347ef752-b641-11e6-9a90-688536262ed1.JPG]]
 
 ===역할분담===
 우린 소통이 많았음. 역할분담 할만큼 이슈의 사이즈가 크지 않고. 서로 돌아가면서 경험적 측면을 살림. 하지만, 어느정도의 포지션은 정함. 팀장/팀원 동등한 소통. 
