@@ -97,7 +97,9 @@
 
 [[https://cloud.githubusercontent.com/assets/23293878/20699461/cc52fc1e-b64a-11e6-9a7e-965ead72440d.JPG]]
 
-[[https://cloud.githubusercontent.com/assets/23293878/20699487/ebcc47ee-b64a-11e6-9b54-9a3a0f6b5df7.png]]
+[[https://cloud.githubusercontent.com/assets/23293878/20703165/130438b8-b65e-11e6-9574-092d68b7f2bf.JPG]]
+
+[[https://cloud.githubusercontent.com/assets/23293878/20704540/fe168834-b662-11e6-8be7-1926c49ec070.JPG]]
 
 > 게시판을 통한 소통을 지향했으며 카카오톡은 지양했습니다. 카카오톡은 최대한 새로운 이벤트(이슈, 코멘트등, 일반적인 git notification) 알림용으로 사용하였습니다.
 
@@ -154,10 +156,21 @@ GitHub의 이슈기능을 이용해 자료를 공유하였습니다. 자료를 �
  그림의 왼쪽위에 픽셀을 뺴와서 그곳에 메시지를 삽입할 것이다. 
 
 ===2.3 플젝게시판 현황===
-플젝게시판은 이렇게 꾸려져가고 있다.
-이거중복이네; 근데 흐름상 필요;
-플젝게시판 사진
-[[https://cloud.githubusercontent.com/assets/23293878/20699487/ebcc47ee-b64a-11e6-9b54-9a3a0f6b5df7.png]]
+
+[[https://cloud.githubusercontent.com/assets/23293878/20704536/fcdc339c-b662-11e6-8c13-42ecf35d2fa7.JPG]]
+> In Progress
+ 프로젝트에서 현재 진행중인 사항에 대한 항목입니다. 진행사항이 변경될 때마다 드래그해 놓으며 사용하였습니다.
+> 깃허브 공부
+ Git/GitHub Study에 대한 사항입니다. 자료에 대한 간단한 링크나 알게된 사항들을 나타내는데 사용하였습니다.
+> 토론
+ 토론할 항목에 대한 사항입니다. 토론에 대한 자세한 사항은 이슈를 통해 다루었습니다.
+[[https://cloud.githubusercontent.com/assets/23293878/20704540/fe168834-b662-11e6-8be7-1926c49ec070.JPG]]
+> 어떻게 사용하는가
+ 프로그램에 사용법 대한 사항 등을 다루는 데에 사용하였습니다.
+> 코드 리뷰
+ 프로그램 코드에 대한 사항을 나타내는 데에 사용하였습니다. 이 역시 주로 각 코드에 대한 코멘트를 통해 더 자세히 다루었습니다.
+> Complete
+ 완료한 사항을 모아 놓는 데에 사용하였습니다. In progress에서 모두 완료한 항목을 옮겨놓았습니다.
 
 ===2.4 이슈===
  이슈는 12시간~48시간 안에 해결 될 만한 이슈를 생성하고 그외에것들은 바로바로 반영하였습니다.
