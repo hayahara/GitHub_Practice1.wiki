@@ -210,7 +210,11 @@ Git/GitHub Study에 대한 사항입니다. 자료에 대한 간단한 링크나
 각자 하루 1개 이상의 커밑을 하면서 진행되었습니다.
 
 [[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/commit2.JPG]]
- 
+
+----
+
+* '''코드 커밑 Blame'''
+[[https://cloud.githubusercontent.com/assets/23293878/20718065/e7c9eee4-b69a-11e6-8aa1-53bd5150b190.png]]
 
 ==2.6 깃이그노어==
 .gitignore를 설정했습니다. git push로 원격저장소에 commit한 내용을 업로드 할때 *.exe, *.dll, *.cache등의 파일등은 제외하였습니다. 각자의 IDE에서 컴파일 하는것을 권장한다고 명시하였고 소스코드와 리소스외에 파일들은 제외시키려고 하였습니다.
