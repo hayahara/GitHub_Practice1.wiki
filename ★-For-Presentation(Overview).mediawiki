@@ -141,12 +141,14 @@ Projects를 생성해서 큰 주제를 나누고 게시판으로 사용하였습
 [[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/branch2.JPG]]
 
 ===2.10 그래프===
- Github를 이용하면서 팀원들이 얼마나 참여하고, 우리의 프로젝트가 얼마나 진행되었는 지를 볼 수 있었습니다.
+ Github를 이용하면서 팀원들이 얼마나 참여하고, 
+ 우리의 프로젝트가 얼마나 진행되었는 지를 볼 수 있었습니다.
 
 [[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/grahp.JPG]]
 
 ===2.11 리드미===
- 리드미를 통하여 사용전 어떻게 사용하는지와 무엇을 위한건지 설명하였습니다. 한글 버전과 영어 버전 둘다 지원합니다.
+ 리드미를 통하여 사용전 어떻게 사용하는지와 무엇을 위한건지 설명하였습니다. 
+ 한글 버전과 영어 버전 둘다 지원합니다.
 
 [[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/readme1.JPG]]
 [[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/readme2.JPG]]
