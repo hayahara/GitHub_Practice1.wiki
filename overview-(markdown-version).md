@@ -67,6 +67,7 @@
  - 코드리뷰
  - WIKI 작성
 
+
  이준환
  - ReadMe 작성(한글버전)
  - GUI 메인 이미지 변경
@@ -75,6 +76,7 @@
  - 라이센스 작성
  - .gitignore 작성
 
+
  김현식
  - 도움말 버튼 및 기능 추가
  - 최대화 / 최소화 버튼 및 기능 추가
@@ -82,6 +84,7 @@
  - Korean_TEST 브랜치 작업
  - GUI 아이콘 추가
  - Pull Request 메시지 작성 및 요청
+
 
  강승연
  - ReadMe 작성(영어버전)
@@ -100,7 +103,7 @@
 
 [[https://cloud.githubusercontent.com/assets/23293878/20699461/cc52fc1e-b64a-11e6-9a7e-965ead72440d.JPG]]
 
-[[https://cloud.githubusercontent.com/assets/23293878/20703165/130438b8-b65e-11e6-9574-092d68b7f2bf.JPG]]
+[[https://cloud.githubusercontent.com/assets/23293878/20704536/fcdc339c-b662-11e6-8c13-42ecf35d2fa7.JPG]]
 
 [[https://cloud.githubusercontent.com/assets/23293878/20704540/fe168834-b662-11e6-8be7-1926c49ec070.JPG]]
 
