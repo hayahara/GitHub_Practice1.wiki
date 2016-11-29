@@ -276,9 +276,7 @@ Popular Content로 가장 많은 조회가 일어난 항목을 보는 것입니�
 
 [[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/readme1.JPG]]
 ----
-[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/readme2.JPG]]
-----
-[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/readme3.JPG]]
+[[https://cloud.githubusercontent.com/assets/23293878/20719580/bc48062a-b69f-11e6-8b60-4daea5f1ed5d.png]]
 
 
 
