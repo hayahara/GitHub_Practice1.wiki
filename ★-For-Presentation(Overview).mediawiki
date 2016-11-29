@@ -107,13 +107,24 @@ Projects를 생성해서 큰 주제를 나누고 게시판으로 사용하였습
 
 ===2.4 이슈===
  이슈는 12시간~48시간 안에 해결 될 만한 이슈를 생성하고 그외에것들은 바로바로 반영하였습니다.
+ 또한 이슈에는 Label과 Milestone를 달아 어떤일을 언제까지 할지를 명시하였고, 분류를 정하였습니다.
 
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/issue_label.JPG]]
+
+ 마일스톤의 경우 우리가 무엇을 언제까지 할지를 정해 일치하는 이슈에 포함하였습니다.
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/issue_mile_O.JPG]]
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/issue_mile_C.JPG]]
+
+
+ 현재 진행중인 이슈입니다.
 [[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/issue_open.JPG]]
 
 
-[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/issue.JPG]]
 
  해결을 완료한 이슈는 Close하였습니다.
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/issue.JPG]]
+
+
 ===2.5 커밑===
  1일 1커밑을 지향하면서 커밑을 했습니다. 
  원 개발자의 5개의 커밋부터 시작하여, 총54개 이상의 커밋을 작성하였습니다.
@@ -152,6 +163,7 @@ Projects를 생성해서 큰 주제를 나누고 게시판으로 사용하였습
 
 ===2.8 브랜치=== 
  브랜치를 만들어 한글화,마크,Gui 개선등의 작업등을 진행하였습니다.
+ 두가지 브런치는 성공적으로 머지 하였고, 회의를 진행하여 한 가지는 사용하지 않았습니다.
 
 [[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/branch.JPG]]
 
@@ -167,7 +179,20 @@ Projects를 생성해서 큰 주제를 나누고 게시판으로 사용하였습
  Github를 이용하면서 팀원들이 얼마나 참여하고, 
  우리의 프로젝트가 얼마나 진행되었는 지를 볼 수 있었습니다.
 
+ Commit의 그래프 입니다. 모두가 협업한 모습을 볼 수 있습니다.
 [[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/grahp.JPG]]
+
+ Popular Content로 가장 많은 조회가 일어난 항목을 보는 것입니다.
+ 이슈의 중요성을 알 수 있습니다.
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/grahp2.JPG]]
+
+ 코드가 얼마나 변경됬는지를 보여주는 그래프 입니다.
+ 기존의 방법을 변경하였기 때문에 코드 변화가 큰 것을 볼 수 있습니다.
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/grahp3.JPG]]
+
+ 프로젝트를 하며 언제, 얼마나 진행을 하였는지를 보여주는 그래프 입니다.
+ 꾸준히 한 모습을 볼 수 있습니다.
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/grahp.4JPG.JPG]]
 
 ===2.11 리드미===
  리드미를 통하여 사용전 어떻게 사용하는지와 무엇을 위한건지 설명하였습니다. 
