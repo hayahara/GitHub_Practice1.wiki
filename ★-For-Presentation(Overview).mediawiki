@@ -330,5 +330,5 @@ GitHub의 이슈기능을 이용해 자료를 공유하였습니다. 자료를 �
  넣으면, 원래 있던 이미지만 나오게 됩니다.
 [[https://cloud.githubusercontent.com/assets/23293878/20709767/902d3468-b67a-11e6-85a2-ee0be94c9567.png]]
 
- > 정리
+> 정리
 [[https://cloud.githubusercontent.com/assets/23293878/20711307/5f87159c-b682-11e6-83c6-4721a1c60290.png]]
