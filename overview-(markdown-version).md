@@ -331,12 +331,12 @@ GitHub의 이슈기능을 이용해 자료를 공유하였습니다. 자료를 �
 ###4.4 전체적인 흐름 그래프###
  or 그림
 
-###4.5문제해결###
+###4.5 문제해결###
  
-###4.6기능제안 및 구현###
+###4.6 기능제안 및 구현###
  [[https://cloud.githubusercontent.com/assets/23293878/20711307/5f87159c-b682-11e6-83c6-4721a1c60290.png]]
  
 
-###4.7풀리퀘스트 결과
+###4.7 풀리퀘스트 결과
 [[https://cloud.githubusercontent.com/assets/23293878/20707104/9696676e-b66d-11e6-9481-fd8645968738.png]]
 [[https://cloud.githubusercontent.com/assets/23293878/20711451/17851bc6-b683-11e6-9362-264588d34273.png]]
