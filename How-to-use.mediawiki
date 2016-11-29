@@ -3,3 +3,4 @@
 ***
 
 (설명 사진 한장 더붙일예정)
+[[https://github.com/5chdn/gltf-tiling-spec/raw/gh-pages/img/buffer-preview.png]]
