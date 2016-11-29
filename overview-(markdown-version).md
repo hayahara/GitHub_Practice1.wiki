@@ -1,0 +1,332 @@
+#1. 시작하며
+
+***
+
+###1.1 팀 구성
+ 이준환
+ 김현식
+ 강승연
+
+###1.2 프로젝트 선정하기
+ 
+ <주제>
+ --------------------------------
+ - 키로거
+ - 핵사뷰
+ - 암복호화 툴
+ - 네트워크 패킷툴
+ - Steganography 툴
+ - Log parser
+ - Diff 툴
+ - Process Explorer
+ 
+ 
+ <git선정기준>
+ --------------------------------
+ - 보안 관련 프로젝트 우선시
+ - 팀원들 모두 이해할 수 있는 언어
+   > C, Python, JAVA
+ - Windows, LiNUX 플랫폼 기반
+ - 활성화된 프로젝트
+> 최근 Commit이 이루어지고 있는 프로젝트
+ - 너무 크지 않은 규모 
+   > 적당한 기능 추가/제안이 가능한 규모
+   > 응용하여 발전시킬 수 있는 규모
+   > 코드분석을 할 수 있을만 한 규모
+ 
+ - 결론
+   > 보안 관련 툴이며 최근 수업과도 연관있는 Steganography 툴로 결정
+ 
+ 
+ <후보>
+ --------------------------------
+ https://github.com/makaveli23/Img_Steganography
+ https://github.com/suadev/steganography-dotnet
+ https://github.com/zodiacon
+ 
+ >최종결론
+ >  Windows 기반에 C#으로 팀원들이 어느정도 이해가 가능하고
+ >  규모가 크지 않으며 최근 Commit도 자주 발생하고 있는 
+ >  "Suadev의 Steganography-dotnet"으로 결정
+
+
+ <원작자와의 Contact>
+[[https://cloud.githubusercontent.com/assets/23293878/20698005/2852a866-b641-11e6-911c-9bb1a2fe26df.JPG]]
+[[https://cloud.githubusercontent.com/assets/23293878/20698010/2f96b130-b641-11e6-96bc-85636f4e39aa.JPG]]
+[[https://cloud.githubusercontent.com/assets/23293878/20698015/347ef752-b641-11e6-9a90-688536262ed1.JPG]]
+
+###1.3 역할분담###
+
+프로젝트를 진행하면서 이슈 등을 통해 많은 소통을 하였습니다. 
+팀장과 팀원들 간의 동등한 소통이 이루어졌고 이를 통해 많은 아이디어들이 나올 수 있었습니다.
+이슈가 역할분담을 할 정도로 크진 않아서, 서로 돌아가면서 경험적 측면을 살리는 쪽으로 진행하였습니다.
+그러나, 어느정도의 포지션은 정하여 진행하였습니다.
+ 
+ 공통
+ - GIT 익히기
+ - 코드리뷰
+ - WIKI 작성
+
+ 이준환
+ - ReadMe 작성(한글버전)
+ - GUI 메인 이미지 변경
+ - 코멘트 추가(Import.cs)
+ - GUI_QUESTION_IMAGE_TEST 브랜치작업 + Merge
+ - 라이센스 작성
+ - .gitignore 작성
+
+ 김현식
+ - 도움말 버튼 및 기능 추가
+ - 최대화 / 최소화 버튼 및 기능 추가
+ - 프로그램 한국어 지원 추가
+ - Korean_TEST 브랜치 작업
+ - GUI 아이콘 추가
+ - Pull Request 메시지 작성 및 요청
+
+ 강승연
+ - ReadMe 작성(영어버전)
+ - GUI 수정 
+ - 코멘트 추가(Export.cs + 영문)
+ - GUI_MODIFICATION 브랜치 작업 + Merge
+ - 원저작자와 컨텍 메시지 작성 및 contact
+
+###1.4 프로젝트 포크###
+> 원저작자에게 긍정적인 참여의 대한 피드백을 받고 Contributer가 되었고, 프로젝트를 포크(Fork) 해왔습니다.
+
+[[https://cloud.githubusercontent.com/assets/23293878/20699261/bcbe85b2-b649-11e6-8000-186a2dca05ba.png]]
+
+
+> Projects를 생성해서 큰 주제를 나누고 게시판으로 사용하였습니다. 
+
+[[https://cloud.githubusercontent.com/assets/23293878/20699461/cc52fc1e-b64a-11e6-9a7e-965ead72440d.JPG]]
+
+[[https://cloud.githubusercontent.com/assets/23293878/20703165/130438b8-b65e-11e6-9574-092d68b7f2bf.JPG]]
+
+[[https://cloud.githubusercontent.com/assets/23293878/20704540/fe168834-b662-11e6-8be7-1926c49ec070.JPG]]
+
+> 게시판을 통한 소통을 지향했으며 카카오톡은 지양했습니다. 카카오톡은 최대한 새로운 이벤트(이슈, 코멘트등, 일반적인 git notification) 알림용으로 사용하였습니다.
+
+[[https://cloud.githubusercontent.com/assets/23293878/20699771/620a3b4a-b64c-11e6-88b9-e3c1cb6f04cf.JPG]]
+
+###1.5 목표 설정###
+프로젝트를 프리뷰하고 전반적인 큰 그림을 구상하고 채워나가기로 했습니다. 
+큰 목표들만 마일스톤으로 설정하고, 기능 구현과 제안은 옵션사항으로 여겨 마일스톤 지정을 하지는 않았습니다.
+
+> 원본 프리뷰 이미지
+[[https://cloud.githubusercontent.com/assets/23293878/20702492/6d4a5b34-b65b-11e6-941f-e779a71eda87.JPG]]
+[[https://cloud.githubusercontent.com/assets/23293878/20702504/79980724-b65b-11e6-9f45-e0e580b7a086.JPG]]
+
+
+구체적인 수행에 앞서 먼저 Git과 GitHub에 대해 공부하는 것을 첫번째 마일스톤으로 잡고, 프로젝트 수행중 필요한 내용을 계속 추가시켜 사용하였습니다.
+
+토론사진같은거
+의견주고받는        <--....? 이슈에서 따오는 것인가...
+
+###1.6 마일스톤###
+마일스톤은 아래와 같이 설정하였습니다.
+
+[[https://cloud.githubusercontent.com/assets/23293878/20702727/6de3127e-b65c-11e6-9751-2677200f576a.JPG]]
+[[https://cloud.githubusercontent.com/assets/23293878/20702869/df3ccb7c-b65c-11e6-8616-c9c28427e9e4.JPG]]
+[[https://cloud.githubusercontent.com/assets/23293878/20702873/e216f4d0-b65c-11e6-97bb-f4684ebd3ddc.JPG]]
+[[https://cloud.githubusercontent.com/assets/23293878/20702871/e09b4552-b65c-11e6-94f5-1ba0dda2c5e2.JPG]]
+
+GitHub 공부 마일스톤은 프로젝트 진행 중 지속적으로 필요한 사항이라 기간을 늘려가며 사용하였습니다.
+
+#2. 진행중
+###2.1 깃/깃헙 스터디###
+GitHub의 이슈기능을 이용해 자료를 공유하였습니다. 자료를 찾아본 후 페이지의 링크를 올리는 식으로 진행하였습니다.
+
+[[https://cloud.githubusercontent.com/assets/23293878/20703158/102b6080-b65e-11e6-9e0f-206bca5e1b9d.JPG]]
+[[https://cloud.githubusercontent.com/assets/23293878/20703164/11ba3af2-b65e-11e6-9ef1-af0c18d07040.JPG]]
+
+또, GitHub에 대해 알게된 소통이 필요없는 간단한 사항들은 프로젝트 게시판을 이용하기도 했습니다.
+
+[[https://cloud.githubusercontent.com/assets/23293878/20703165/130438b8-b65e-11e6-9574-092d68b7f2bf.JPG]]
+
+###2.2 코드리뷰###
+
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/import.JPG]]
+
+ Import하는 부분의 핵심. 이미지의 한 부분을 추출해서, RGB값중 끝2비트에 메시지를 삽입하는 과정
+
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/export.JPG]]
+
+ Export하는 부분의 핵심. 추출할 이미지를 선택한 뒤, RGB값 2비트씩을 재조합.
+
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/helper.JPG]]
+
+ Helper 클래스로, 이미지의 픽셀을 뽑아내오는 과정이다. 
+ 그림의 왼쪽위에 픽셀을 뺴와서 그곳에 메시지를 삽입할 것이다. 
+
+###2.3 플젝게시판 현황###
+
+[[https://cloud.githubusercontent.com/assets/23293878/20704536/fcdc339c-b662-11e6-8c13-42ecf35d2fa7.JPG]]
+> In Progress
+ 프로젝트에서 현재 진행중인 사항에 대한 항목입니다. 진행사항이 변경될 때마다 드래그해 놓으며 사용하였습니다.
+> 깃허브 공부
+ Git/GitHub Study에 대한 사항입니다. 자료에 대한 간단한 링크나 알게된 사항들을 나타내는데 사용하였습니다.
+> 토론
+ 토론할 항목에 대한 사항입니다. 토론에 대한 자세한 사항은 이슈를 통해 다루었습니다.
+[[https://cloud.githubusercontent.com/assets/23293878/20704540/fe168834-b662-11e6-8be7-1926c49ec070.JPG]]
+> 어떻게 사용하는가
+ 프로그램에 사용법 대한 사항 등을 다루는 데에 사용하였습니다.
+> 코드 리뷰
+ 프로그램 코드에 대한 사항을 나타내는 데에 사용하였습니다. 이 역시 주로 각 코드에 대한 코멘트를 통해 더 자세히 다루었습니다.
+> Complete
+ 완료한 사항을 모아 놓는 데에 사용하였습니다. In progress에서 모두 완료한 항목을 옮겨놓았습니다.
+
+###2.4 이슈###
+ 이슈는 12시간~48시간 안에 해결 될 만한 이슈를 생성하고 그외에것들은 바로바로 반영하였습니다.
+ 또한 이슈에는 Label과 Milestone를 달아 어떤일을 언제까지 할지를 명시헀고, 분류를 정하였습니다.
+
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/issue_label.JPG]]
+
+ 마일스톤의 경우 우리가 무엇을 언제까지 할지를 정해 일치하는 이슈에 포함하였습니다.
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/issue_mile_O.JPG]]
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/issue_mile_C.JPG]]
+
+
+ 현재 진행중인 이슈입니다.
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/issue_open.JPG]]
+
+
+
+ 해결을 완료한 이슈는 Close하였습니다.
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/issue.JPG]]
+
+
+###2.5 커밑###
+ 1일 1커밑을 지향하면서 커밑을 했습니다. 
+ 원 개발자의 5개의 커밋부터 시작하여, 총54개 이상의 커밋을 작성하였습니다.
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/commit_num.JPG]]
+
+
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/commit1.JPG]]
+
+ 최소 하루에 1개씩 커밋을 하자는 생각을 가지고 꾸준히 진행하였습니다.
+
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/commit2.JPG]]
+ 
+
+###2.6 깃이그노어###
+ .gitignore를 설정했습니다. git push로 원격저장소에 commit한 내용을 업로드 할때 *.exe, *.dll, *.cache등의 파일등은 제외하였습니다. 각자의 IDE에서 컴파일 하는것을 권장한다고 명시하였고 소스코드와 리소스외에 파일들은 제외시키려고 하였습니다.
+|--------------------------------|
+
+[[https://cloud.githubusercontent.com/assets/23293878/20676203/5544e380-b5d2-11e6-9487-73547fef72d5.png" border=5>
+
+|--------------------------------|
+###2.7 코멘트###
+ 카톡 대신에 프로젝트 토론게시판, 코멘트를 통해서 소통을 하였습니다. 
+ 또한 실제 코드리뷰에 대해서는 직접 대면토론을 하기도 하였습니다.
+
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/comment.JPG]]
+
+ 의견을 제시하고, 팀원들은 그에 대한 생각을 제시하였습니다.
+
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/comment2.JPG]]
+
+
+
+
+ 협업은 토론(게시판(플젝) + 이슈 코멘트), 즉 깃헙으로 "소통" + "협업" 이라고 생각합니다.
+ 협업과정에서 역할분담하고 모두 깃/깃헙경험을 중심으로 하였습니다.
+
+###2.8 브랜치### 
+ 브랜치를 만들어 한글화,마크,Gui 개선등의 작업등을 진행하였습니다.
+ 두가지 브런치는 성공적으로 머지 하였고, 회의를 진행하여 한 가지는 사용하지 않았습니다.
+
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/branch.JPG]]
+
+ 팀원들은 분담 작업을 통해 자신만의 방법으로 프로그램을 개발할 수 있었습니다.
+
+###2.9 머지###
+ 머지를 하는과정에서 충돌이 일어나는 사건도 있었습니다. 
+ 이로 인해 작업의 진행이 잠시 멈추었지만, 결국 해결하여 
+ Git의 한 가지를 더 배울 수 있었습니다.
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/branch2.JPG]]
+
+###2.10 그래프###
+ Github를 이용하면서 팀원들이 얼마나 참여하고, 
+ 우리의 프로젝트가 얼마나 진행되었는 지를 볼 수 있었습니다.
+
+ Commit의 그래프 입니다. 모두가 협업한 모습을 볼 수 있습니다.
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/grahp.JPG]]
+
+ Popular Content로 가장 많은 조회가 일어난 항목을 보는 것입니다.
+ 이슈의 중요성을 알 수 있습니다.
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/grahp2.JPG]]
+
+ 코드가 얼마나 변경됬는지를 보여주는 그래프 입니다.
+ 기존의 방법을 변경하였기 때문에 코드 변화가 큰 것을 볼 수 있습니다.
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/grahp3.JPG]]
+
+ 프로젝트를 하며 언제, 얼마나 진행을 하였는지를 보여주는 그래프 입니다.
+ 꾸준히 한 모습을 볼 수 있습니다.
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/grahp.4JPG.JPG]]
+
+###2.11 리드미###
+ 리드미를 통하여 사용전 어떻게 사용하는지와 무엇을 위한건지 설명하였습니다. 
+ 한글 버전과 영어 버전 둘다 지원합니다.
+
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/readme1.JPG]]
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/readme2.JPG]]
+[[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/readme3.JPG]]
+
+#3. 마무리
+###3.1 풀리퀘스트###
+[[https://cloud.githubusercontent.com/assets/23293878/20676524/541b498a-b5d3-11e6-80d2-71c299c6669c.png]]
+ 원저자에게 풀리퀘스트를 요청하였습니다! 
+
+[[https://cloud.githubusercontent.com/assets/23293878/20676620/ad5b26dc-b5d3-11e6-8d99-b14b0b03d721.png]]
+ 아직 응답은 없지만 기대해봅니다!
+
+###3.2 라이센스###
+ㅎㅇㅎㅅㄴㄷ 라이센스를 작성하고 라이센스를 적용하였습니다! Beerware License, Bob Please License(BPL)에서 영감을 얻어서 작성한 우리팀만의 특색이 담긴 라이센스입니다. 다음은 라이센스의 내용입니다. ㅎㅇㅎㅅㄴㄷ 라이센스(https://ur0n2.com/LICENSE.txt)
+
+[[https://cloud.githubusercontent.com/assets/23293878/20676980/fbe1a230-b5d4-11e6-9fa7-1372add3f3fb.png]]
+
+###3.3 릴리즈###
+제안한 기능들이 계획 이상으로 구현되었고 어느정도 완료후에 풀리퀘스트와 라이센싱을 기념하면서 새버전을 2번 릴리즈 하였습니다.
+
+[[https://cloud.githubusercontent.com/assets/23293878/20677212/ba931024-b5d5-11e6-80ad-c721a34dcba4.png]]
+
+#4. 느낀점
+###4.1 협업의 중요성###
+ 팀을 간소하게 구성했습니다. 
+ 
+ 기능추가 보다 깃과 깃헙의 모든 기능들을 경험해보는 것이 목표였습니다.
+ 
+ 할 수 있는 오픈소스를 분석하고 가능한 구체적인 기능제안을 하고 구현해보았습니다.
+ 
+ 결국 우리팀은 11월 29일 아침, 풀리퀘스트를 받았습니다!
+ 
+[[https://cloud.githubusercontent.com/assets/23293878/20707073/76fcefa4-b66d-11e6-9ec7-03160956275e.png|center]]
+ 
+ 그리고 우리는 컨트리뷰터가 되었고 원저자에게 한글설명부분을 영어로 번역하자고 제안도 받았습니다!
+[[https://cloud.githubusercontent.com/assets/23293878/20707104/9696676e-b66d-11e6-9481-fd8645968738.png]]
+  
+ 작은 것들 하나하나 익혀나가다 보니, 코드부분이 아니라 프로젝트 분석, 리드미, 라이센스, 이슈등을 결국 기여까지 하는데 있어서 모두가 협업에 잘 참여했기에 가능했습니다. 여기에서 소통이 중요한 부분이었습니다.
+
+###4.2 소통의 필요성###
+ 우리는 카카오톡에 익숙합니다. 하지만 처음 시작시 카카오톡을 지양하자고 했습니다. 그래서 대부분 앞에서 보셨다시피 ㅎㅇㅎㅅㄴㄷ와 같이 알림으로 카카오톡을 사용하였습니다. 
+ 
+ 깃허브도 글쓰기와 코멘트가 실시간으로 업데이트 됩니다. 따라서 실시간으로 대화하는데도 큰무리가 없었습니다. 팀장의 지시와 서로의 의견을 내고 결론을 도출하고 분업하는 과정이 작지만 반복적으로 해보니 소통은 아주 중요했습니다. 
+
+[[https://cloud.githubusercontent.com/assets/23293878/20707381/8ab0eb76-b66e-11e6-9fb0-07c009a38e50.png|center|100px]]
+  
+ 예를 들어, GUI를 변경하자는 것은 묵살된 것도 있습니다. 혹은 문제해결과 같은 과정이 스쳐 지나간적도 많습니다. 많은 의견속에 아까운 아이디어들이 많았기에 기록으로(Accounting) 남기려고 노력하였습니다. 이것은 Projects 게시판을 이용해서 snippet으로 관리하였습니다.
+
+
+###4.3 우리팀만의 특성###
+라이센스, 게시판활용, 카톡지양, 1일1커밑, 소통!!젤중요
+###4.4 전체적인 흐름 그래프###
+ or 그림
+
+###문제해결###
+
+###기능제안 및 구현###
+ 90% 수행. 나머지는 구체적인 제안을 함
+
+###풀리퀘스트 결과
+실제 풀리퀘 받아줌(아직)
+와 여기까지 깔끔하게!
