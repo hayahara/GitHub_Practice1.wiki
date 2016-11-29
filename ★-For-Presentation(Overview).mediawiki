@@ -17,6 +17,7 @@
  - Diff 툴
  - Process Explorer
  
+ 
  <git선정기준>
  --------------------------------
  - 보안 관련 프로젝트 우선시
@@ -29,20 +30,22 @@
    > 적당한 기능 추가/제안이 가능한 규모
    > 응용하여 발전시킬 수 있는 규모
    > 코드분석을 할 수 있을만 한 규모
-
- **결론**
- 보안 관련 툴이며 최근 수업과도 연관있는 Steganography 툴로 결정
+ 
+ >>결론
+   보안 관련 툴이며 최근 수업과도 연관있는 Steganography 툴로 결정
+ 
  
  <후보>
  --------------------------------
  https://github.com/makaveli23/Img_Steganography
  https://github.com/suadev/steganography-dotnet
  https://github.com/zodiacon
+ 
+ >>최종결론
+   Windows 기반에 C#으로 팀원들이 어느정도 이해가 가능하고
+   규모가 크지 않으며 최근 Commit도 자주 발생하고 있는 
+   "Suadev의 Steganography-dotnet"으로 결정
 
- **결론**
- Windows 기반에 C#으로 팀원들이 어느정도 이해가 가능하고
- 규모가 크지 않으며 최근 Commit도 자주 발생하고 있는 
- "Suadev의 Steganography-dotnet"으로 결정
 
  <원작자와의 Contact>
 [[https://cloud.githubusercontent.com/assets/23293878/20698005/2852a866-b641-11e6-911c-9bb1a2fe26df.JPG]]
@@ -107,7 +110,7 @@ Projects를 생성해서 큰 주제를 나누고 게시판으로 사용하였습
 
 ===2.4 이슈===
  이슈는 12시간~48시간 안에 해결 될 만한 이슈를 생성하고 그외에것들은 바로바로 반영하였습니다.
- 또한 이슈에는 Label과 Milestone를 달아 어떤일을 언제까지 할지를 명시하였고, 분류를 정하였습니다.
+ 또한 이슈에는 Label과 Milestone를 달아 어떤일을 언제까지 할지를 명시헀고, 분류를 정하였습니다.
 
 [[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/issue_label.JPG]]
 
