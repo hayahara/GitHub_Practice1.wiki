@@ -179,7 +179,7 @@ Git/GitHub Study에 대한 사항입니다. 자료에 대한 간단한 링크나
 
 ==2.4 이슈==
 이슈는 12시간~48시간 안에 해결 될 만한 이슈를 생성하고 그외에것들은 바로바로 반영하였습니다.
-또한 이슈에는 Label과 Milestone를 달아 어떤일을 언제까지 할지를 명시헀고, 분류를 정하였습니다.
+또한 이슈에는 Label과 Milestone를 달아 어떤일을 언제까지 할지를 명시했고, 분류를 정하였습니다.
 
 [[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/issue_label.JPG]]
 
@@ -258,7 +258,7 @@ Commit의 그래프 입니다. 모두가 협업한 모습을 볼 수 있습니�
 Popular Content로 가장 많은 조회가 일어난 항목을 보는 것입니다. 이슈의 중요성을 알 수 있습니다.
 [[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/grahp2.JPG]]
 
-코드가 얼마나 변경됬는지를 보여주는 그래프 입니다. 기존의 Charset을 변경하였기 때문에 코드 변화가 큰 것을 볼 수 있습니다.
+코드가 얼마나 변경됬는지를 보여주는 그래프 입니다.기존의 Charset을 변경하였기 때문에 코드 변화가 큰 것을 볼 수 있습니다.
 [[https://raw.githubusercontent.com/hayahara/GitHub_Practice1/master/Image/grahp3.JPG]]
 
 프로젝트를 하며 언제, 얼마나 진행을 하였는지를 보여주는 그래프 입니다. 하루도 빠짐없이 꾸준히 한 모습을 볼 수 있습니다.
@@ -323,8 +323,8 @@ Popular Content로 가장 많은 조회가 일어난 항목을 보는 것입니�
 
 
 ==4.3 우리팀만의 특성==
- 우리팀 Let's contributor는 라이센스를 적용하였습니다. 그리고 팀원간에 소통을 게시판으로 하였습니다.
- 또한 터키인(원작자)와도 소통을 하였고, Readme를 한영버전으로 작성하여 누구든 읽을 수 있게 하였습니다.
+우리팀 Let's contributor는 라이센스를 적용하였습니다. 그리고 팀원간에 소통을 게시판으로 하였습니다.
+또한 터키인(원작자)와도 소통을 하였고, Readme를 한영버전으로 작성하여 누구든 읽을 수 있게 하였습니다.
 
 ==4.4 기능제안 및 구현==
 프로젝트에 개선하고싶은 기능을 미리 정해놓았습니다.
